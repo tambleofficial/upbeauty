@@ -8,7 +8,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <base href="/">
-<title>UP BEAUTY 업뷰티 | 대구 대명동 퍼스널 입술·눈썹·헤어라인 반영구</title>
+<title>대구 입술문신·눈썹문신·헤어라인 반영구 | 업뷰티 대명동</title>
 <meta name="description" content="업뷰티는 현재 얼굴의 인상과 피부톤, 평소 선호하는 분위기를 살펴본 뒤 눈썹·입술·헤어라인·아이라인 디자인을 대표원장이 1:1로 상담하고 진행하는 퍼스널 뷰티 디자인 스튜디오입니다. 대구 남구 대명로65 7층.">
 <meta name="keywords" content="업뷰티,UP BEAUTY,대구 반영구,대명동 반영구,입술 반영구,퍼스널 입술,눈썹 문신,눈썹 디자인,헤어라인,아이라인">
 <link rel="canonical" href="https://upbeauty1004.com/">
@@ -48,7 +48,7 @@
 class Component extends DCLogic {
   pages = ['Home', 'About', 'Program', 'Cases', 'Price-Guide', 'Contact'];
   slugs = { Home: '', About: 'about', Program: 'program', Cases: 'cases', 'Price-Guide': 'price-guide', Contact: 'contact' };
-  titles = { Home: 'UP BEAUTY 업뷰티 | 대구 대명동 퍼스널 입술·눈썹·헤어라인 반영구', About: 'ABOUT | UP BEAUTY 업뷰티', Program: 'PROGRAM | UP BEAUTY 업뷰티', Cases: 'CASES | UP BEAUTY 업뷰티', 'Price-Guide': 'PRICE & GUIDE | UP BEAUTY 업뷰티', Contact: 'CONTACT | UP BEAUTY 업뷰티' };
+  titles = { Home: '대구 입술문신·눈썹문신·헤어라인 반영구 | 업뷰티 대명동', About: '대구 대명동 반영구 스튜디오, 업뷰티 소개', Program: '대구 입술반영구·눈썹·헤어라인·아이라인 시술 | 업뷰티', Cases: '대구 눈썹문신·입술문신 시술 전후와 후기 | 업뷰티', 'Price-Guide': '대구 반영구 가격·소요시간 안내 | 업뷰티', Contact: '업뷰티 상담·오시는 길 | 대구 남구 대명로65' };
   state = { page: this.fromHash() };
   fromHash() { const seg = location.pathname.replace(/^\/+|\/+$/g, '').split('/')[0].toLowerCase(); const bySlug = Object.keys(this.slugs).find(k => this.slugs[k] === seg); if (seg && bySlug) return bySlug; const h = decodeURIComponent((location.hash || '').slice(1)).split('/')[0]; return this.pages.includes(h) ? h : 'Home'; }
   meta(p) { document.title = this.titles[p]; const c = document.querySelector('link[rel=canonical]'); if (c) c.href = 'https://upbeauty1004.com/' + (this.slugs[p] ? this.slugs[p] + '/' : ''); }
